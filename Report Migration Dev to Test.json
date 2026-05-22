@@ -1,0 +1,79 @@
+{
+  "individualResults" : [ {
+    "database" : "PROD",
+    "databaseType" : "Oracle",
+    "exception" : null,
+    "flywayVersion" : "12.6.2-rc2067",
+    "initialSchemaVersion" : "001.20260521135117",
+    "licenseFailed" : false,
+    "migrations" : [ {
+      "category" : "Versioned",
+      "description" : "68768",
+      "executionTime" : 44,
+      "filepath" : "C:\\Users\\68768\\Documents\\FIFGROUP\\IT CORE\\Training\\DBVC\\Flyway\\fifgroup_workshop\\migrations\\V002_20260521165649__68768.sql",
+      "type" : "SQL",
+      "version" : "002.20260521165649"
+    } ],
+    "migrationsExecuted" : 1,
+    "operation" : "migrate",
+    "schemaName" : "BRYAN",
+    "success" : true,
+    "targetSchemaVersion" : "002.20260521165649",
+    "timestamp" : "2026-05-22T09:49:05.5724424",
+    "totalMigrationTime" : 44,
+    "warnings" : [ "outOfOrder mode is active. Migration of schema \"BRYAN\" may not be reproducible." ]
+  }, {
+    "allSchemasEmpty" : false,
+    "database" : "",
+    "exception" : null,
+    "flywayVersion" : "12.6.2-rc2067",
+    "licenseFailed" : false,
+    "migrations" : [ {
+      "category" : "Baseline",
+      "description" : "baseline",
+      "executionTime" : 0,
+      "filepath" : "C:\\Users\\68768\\Documents\\FIFGROUP\\IT CORE\\Training\\DBVC\\Flyway\\fifgroup_workshop\\migrations\\B001_20260521135117__baseline.sql",
+      "installedBy" : "",
+      "installedOnUTC" : "",
+      "rawVersion" : "001_20260521135117",
+      "shouldExecuteExpression" : null,
+      "state" : "Ignored (Baseline)",
+      "type" : "SQL_BASELINE",
+      "undoFilepath" : "",
+      "undoable" : "No",
+      "version" : "001.20260521135117"
+    }, {
+      "category" : "",
+      "description" : "<< Flyway Baseline >>",
+      "executionTime" : 0,
+      "filepath" : "",
+      "installedBy" : "BRYAN",
+      "installedOnUTC" : "2026-05-21T07:42:45.516017Z",
+      "rawVersion" : "001.20260521135117",
+      "shouldExecuteExpression" : null,
+      "state" : "Baseline",
+      "type" : "BASELINE",
+      "undoFilepath" : "",
+      "undoable" : "No",
+      "version" : "001.20260521135117"
+    }, {
+      "category" : "Versioned",
+      "description" : "68768",
+      "executionTime" : 0,
+      "filepath" : "C:\\Users\\68768\\Documents\\FIFGROUP\\IT CORE\\Training\\DBVC\\Flyway\\fifgroup_workshop\\migrations\\V002_20260521165649__68768.sql",
+      "installedBy" : "",
+      "installedOnUTC" : "",
+      "rawVersion" : "002_20260521165649",
+      "shouldExecuteExpression" : null,
+      "state" : "Pending",
+      "type" : "SQL",
+      "undoFilepath" : "C:\\Users\\68768\\Documents\\FIFGROUP\\IT CORE\\Training\\DBVC\\Flyway\\fifgroup_workshop\\migrations\\U002_20260521165649__UNDO-68768.sql",
+      "undoable" : "Yes",
+      "version" : "002.20260521165649"
+    } ],
+    "operation" : "info",
+    "schemaName" : "BRYAN",
+    "schemaVersion" : "001.20260521135117",
+    "timestamp" : "2026-05-22T09:48:42.6580302"
+  } ]
+}
