@@ -1,0 +1,13 @@
+{
+  "filters": {
+    "table": [
+      "\!^BRYAN.APP_ROLE$",
+      "\!^BRYAN.CUSTOMER$",
+      "\!^BRYAN.CATEGORY$",
+      "\!^BRYAN.USERS$"
+    ],
+    "synonym": [
+      "\!^BRYAN.FLYWAY_SNAPSHOT_HISTORY$"
+    ]
+  }
+}
